@@ -1,0 +1,49 @@
+/* A PALETA: #F1F6F9(branco gelo), #14274E(azul escuro), #394867(azul acizentado) */
+/*============================Seção Tags=========================*/
+
+body{
+    margin: 0;
+    text-align: center;
+    font-family: 'Merryweather', 'serif';
+    color: white;
+}
+
+h1{
+    font-family: 'Sacramento', cursive;
+    margin: 0 auto;    
+}
+
+h2, h3{
+    font-family: 'MKontserrat', sans-serif;
+}
+
+
+/*============================Seção classes=========================*/
+
+.top_container{
+    background-color: #14274e; 
+    padding-top: 100px;
+    position: relative;
+    
+}
+
+.efeito{
+    text-decoration: underline;
+}
+
+.celebro_tech_cima{
+    position: absolute;
+    right: 20%;
+    top: 50px;
+    
+}
+
+.celebro_tech_baixo{
+    position: absolute;
+    right: 70%;
+    bottom: 1%;
+}
+.tecnologia{
+    position: relative;
+    
+}

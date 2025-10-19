@@ -1,0 +1,30 @@
+/*=================SEÇÃO DE TAGS======================== */
+
+h1{
+    color: blue;
+}
+img{
+    background-color : red;
+}
+
+
+/*================SEÇÃO DE CLASSES====================== */
+
+.BibliaSagrada {
+    background-color: royalblue;
+
+}
+
+.SinalDaCruz {
+    background-color: sandybrown;
+}
+
+/*================SEÇÃO DE ID====================== */
+
+#cabecalho {
+    color: red;
+}
+
+#cabecalho:hover{
+    color: black
+}
